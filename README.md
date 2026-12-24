@@ -10,6 +10,15 @@ Fly across six overhead maps and five side-scrolling stages. Take the original r
 
 ## First launch
 
+**Required X68000 disks** — Use both images of the 1988 Sharp X68000 release. Each file is **1,261,824 bytes** including the DIM header.
+
+| Disk | Reference filename |
+| --- | --- |
+| 1 | `Thunder Force II (1988)(Technosoft)(Disk 1 of 2).dim` |
+| 2 | `Thunder Force II (1988)(Technosoft)(Disk 2 of 2).dim` |
+
+The launcher checks the contents by SHA-256, so your filenames can differ. The optional Mega Drive / Genesis ROM only unlocks an extra soundtrack. You still need both DIM files for the first installation.
+
 1. Extract the ZIP to a writable folder on a Windows 10 or 11 x64 PC. Open **Launcher.exe**.
 2. Drop **both original Thunder Force II X68000 DIM files** onto the window, together or one at a time. Either order works. You can also click the disks.
 3. Choose **Install and play**. Allow a few minutes for the first build. Keep the launcher open while it compiles the game and records the two short tutorials.
@@ -17,16 +26,18 @@ Fly across six overhead maps and five side-scrolling stages. Take the original r
 
 **Setup works offline.** The launcher contains the compiler, Python runtime, libraries, fonts, translations, manual and press illustrations. It needs no separate compiler installation, emulator or system ROM. Your game disks stay on your computer. The download contains no DIM images, cartridge ROM, game executable or music.
 
+**Updating an existing installation** — Close the game and launcher. Replace `Launcher.exe` in the same folder and choose **Install and play**. The launcher rebuilds the game using your existing `disks.bin` and keeps your settings and rankings.
+
 <details>
-<summary>Launcher and supported disks</summary>
+<summary>Launcher and disk checksums</summary>
 
 ![The two disk slots before installation](docs/launcher.png)
 
-The two supported DIM images are 1,261,824 bytes each. Their SHA-256 digests, in disk order, are
+SHA-256 checksums for the two complete DIM files
 
 ```text
-4987bcfd96a5c2dfe44b877cef7383cd66ce78da8349d64bc45e39ddb769cba7
-24eb5ea065862c23dde3a0a0f89709e34c19b5508c92661728f069bc8c699d8b
+Disk 1  4987bcfd96a5c2dfe44b877cef7383cd66ce78da8349d64bc45e39ddb769cba7
+Disk 2  24eb5ea065862c23dde3a0a0f89709e34c19b5508c92661728f069bc8c699d8b
 ```
 
 The launcher validates the contents, strips the DIM headers and creates `disks.bin` locally. A matching `CGROM.DAT` beside either disk or the launcher is optional. Fusion Pixel supplies Japanese text without it.
@@ -109,6 +120,8 @@ The ZIP and SHA-256 file are written to `build/release`. Building the launcher d
 ## Credits
 
 Windows port and launcher by **[yeiben99](https://github.com/yeiben99)**. Original Thunder Force II by **Tecno Soft**. This independent fan project builds on [MelusinaSTG](https://github.com/yeiben99/MelusinaSTG).
+
+The launcher icon uses the red II from the title screen. The game icon shows the fighter from the X68000 opening. Both graphics are from the first disk.
 
 The thirteen magazine details come from *Micom BASIC Magazine*, November 1988, pp. 294–295 and December 1988, p. 297. Game images and magazine material belong to their respective owners.
 

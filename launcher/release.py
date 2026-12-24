@@ -48,7 +48,7 @@ def kit():
                 put(z,'compiler/'+name,comp.read(item))
         for pattern in ['src/*.h','src/*.cpp','src/*.rc','src/press.inc','src/press.bgr','tools/howto.cpp','tests/base.txt',
                         'vendor/*.h','vendor/*.cpp','vendor/*.ipp','vendor/LICENSE','build.py','decode68.py',
-                        'art/controls/*.webp','i18n/local.bin']:
+                        'art/controls/*.webp','art/game.ico','i18n/local.bin']:
             for path in sorted(root.glob(pattern)):
                 if path.name in ('launcher.cpp','launcher_disks.h','setup_art.h'):
                     continue

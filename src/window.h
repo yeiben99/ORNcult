@@ -226,6 +226,8 @@ struct Window {
     uint64_t deadline = 0;
     bool wasPaused = false, fullscreen = false, paused = false;
     void open(bool hidden) {
+        SDL_SetHint(SDL_HINT_WINDOWS_INTRESOURCE_ICON, "101");
+        SDL_SetHint(SDL_HINT_WINDOWS_INTRESOURCE_ICON_SMALL, "101");
         if (SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMECONTROLLER))
             stop(SDL_GetError());
         window =

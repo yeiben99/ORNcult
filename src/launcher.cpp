@@ -34,7 +34,7 @@ struct Button {
 };
 Button buttons[]={{Start,318,704,388,66},{Browse,722,532,259,50},{Forget,722,585,259,31},
                   {Intro,36,632,952,50},{Folder,25,708,252,58},{Language,747,708,252,58},
-                  {Disk1,120,444,312,46},{Disk2,592,444,312,46}};
+                  {Disk1,120,435,312,44},{Disk2,592,435,312,44}};
 Button &item(Id id) { return buttons[id-Start]; }
 Str wide(lang::S s) {
     Str result(MultiByteToWideChar(CP_UTF8,0,s.data(),int(s.size()),nullptr,0),0);
@@ -128,6 +128,10 @@ void composeArt(){
     }
     if(!hasArt)setupArt::empty();
 }
+constexpr const wchar_t *diskNames[]={
+    L"Thunder Force II (1988)(Technosoft)(Disk 1 of 2).dim",
+    L"Thunder Force II (1988)(Technosoft)(Disk 2 of 2).dim"
+};
 void scene(HDC dc) {
     RECT area; GetClientRect(window,&area);
     fill(dc,area,ink);
@@ -144,11 +148,13 @@ void scene(HDC dc) {
     }
     for(int i:{0,1}){
         int center=276+472*i;
+        if(!installed)
+            label(dc,box(center-234,480,468,26),diskNames[i],17,muted,500,DT_CENTER);
         bool verified=!media.images[i].empty();
         if(!hasArt)setupArt::decals(dc,center,i);
         auto state=installed?"Installed":verified?"Verified":"Required";
         auto caption=t(i?"Disk 2":"Disk 1")+L"   ·   "+t(state);
-        label(dc,box(center-213,installed?425:400,426,37),caption,22,installed||verified?ready:i?RGB(255,154,134):blue,600,DT_CENTER);
+        label(dc,box(center-213,installed?425:396,426,37),caption,22,installed||verified?ready:i?RGB(255,154,134):blue,600,DT_CENTER);
     }
     if(offline::child)
         label(dc,box(35,464,954,32),t("Please wait. First setup runs offline and can take a few minutes."),19,blue,500,DT_CENTER);
@@ -296,13 +302,17 @@ void choose() {
     if(GetOpenFileNameW(&dialog))linkRom(file);
 }
 constexpr auto invalidDisks="Select the original Thunder Force II X68000 disk images in DIM format.";
+void diskError(){
+    auto message=t(invalidDisks)+L"\n\n"+diskNames[0]+L"\n"+diskNames[1];
+    MessageBoxW(window,message.c_str(),L"Thunder Force II",MB_ICONWARNING | MB_OK);
+}
 void importDisks(const std::vector<originals::Path> &paths){
     if(installed){
         MessageBoxW(window,t("Both disks are installed. You can play now.").c_str(),L"Thunder Force II",MB_ICONINFORMATION);
         return;
     }
     auto result=media.add(paths);
-    if(result==originals::Selection::Invalid)return error(invalidDisks);
+    if(result==originals::Selection::Invalid)return diskError();
     if(result==originals::Selection::Duplicate)return error("That disk is already selected. Add the other disk.");
     refresh();
     focusNext();
@@ -469,7 +479,7 @@ LRESULT CALLBACK proc(HWND h,UINT msg,WPARAM w,LPARAM l) {
         if(count<=2)for(UINT i=0;i<count;++i)
             if(DragQueryFileW(drop,i,file,std::size(file)))files.emplace_back(file);
         DragFinish(drop);
-        if(files.empty() || files.size()!=count)error(invalidDisks);
+        if(files.empty() || files.size()!=count)diskError();
         else if(count==2 || !_wcsicmp(files[0].extension().c_str(),L".dim"))importDisks(files);
         else linkRom(files[0]);
         return 0;
@@ -496,13 +506,19 @@ bool setup(HINSTANCE instance) {
     wchar_t module[32768];
     GetModuleFileNameW(nullptr,module,std::size(module));
     std::filesystem::current_path(std::filesystem::path(module).parent_path());
-    WNDCLASSW wc{};
+    WNDCLASSEXW wc{};
+    wc.cbSize=sizeof wc;
     wc.lpszClassName=L"TF2Launcher";
     wc.lpfnWndProc=proc;
     wc.hInstance=instance;
     wc.hCursor=LoadCursorW(nullptr,IDC_ARROW);
-    wc.hIcon=LoadIconW(nullptr,IDI_APPLICATION);
-    RegisterClassW(&wc);
+    auto icon=[&](int w,int h){
+        return (HICON)LoadImageW(instance,MAKEINTRESOURCEW(101),IMAGE_ICON,
+                                 GetSystemMetrics(w),GetSystemMetrics(h),LR_SHARED);
+    };
+    wc.hIcon=icon(SM_CXICON,SM_CYICON);
+    wc.hIconSm=icon(SM_CXSMICON,SM_CYSMICON);
+    RegisterClassExW(&wc);
     POINT cursor{};GetCursorPos(&cursor);
     MONITORINFO m{sizeof m};
     GetMonitorInfoW(MonitorFromPoint(cursor,MONITOR_DEFAULTTONEAREST),&m);
