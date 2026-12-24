@@ -1,0 +1,108 @@
+RANK|Rank|Rang|Rank|Rang|Rank|ランク|难度|랭크|難度
+FOCUS|Objetivo|Cible|Obiettivo|Ziel|Alvo|目標|目标|목표|目標
+WAVE|WAVE|WAVE|WAVE|WAVE|WAVE|ウェーブ|波动炮|웨이브|波動炮
+OUTLINE|Contorno|Contour|Contorno|Umriss|Contorno|輪郭|轮廓|윤곽|輪廓
+WIDE|Amplio|Large|Ampio|Weit|Amplo|広域|广域|넓게|廣域
+CLOSE|Cerca|Proche|Vicino|Nah|Perto|拡大|近景|가까이|近景
+LIGHT|Leve|Léger|Lieve|Leicht|Leve|弱|弱|약|弱
+MEDIUM|Medio|Moyen|Medio|Mittel|Médio|中|中|중|中
+STRONG|Fuerte|Fort|Forte|Stark|Forte|強|强|강|強
+BASES|Bases|Bases|Basi|Basen|Bases|基地|基地|기지|基地
+ZONES|Zonas|Zones|Zone|Zonen|Zonas|エリア|区域|구역|區域
+WAVES|Oleadas|Vagues|Ondate|Wellen|Ondas|敵編隊|敌群|편대|敵群
+RINGS|Anillos|Cercles|Anelli|Ringe|Anéis|リング|圆环|원|圓環
+GUIDED|Con guía|Guidage|Guida|Mit Hilfe|Com guia|ガイド|引导|안내|引導
+HORI + BOSS|Lateral + jefe|Profil + boss|Lato + boss|Seite + Boss|Lateral + chefe|横とボス|横版和首领|횡스크롤 및 보스|橫版和首領
+ALL ENEMIES|Todo enemigo|Tous les ennemis|Tutti i nemici|Alle Gegner|Todos os inimigos|全敵|全部敌人|모든 적|全部敵人
+ALL ASSISTS|Todas las ayudas|Toutes les aides|Tutti gli aiuti|Alle Hilfen|Todas as ajudas|全アシスト|所有辅助|모든 보조|所有輔助
+WALLS AND GATES|Muros y puertas|Murs et portes|Muri e porte|Wände und Tore|Muros e portões|壁とゲート|墙和门|벽과 문|墻和門
+SIDE RADAR|Radar lateral|Radar latéral|Radar laterale|Seitenradar|Radar lateral|横画面レーダー|横版雷达|횡스크롤 레이더|橫版雷達
+BASE ARROWS|Flechas de bases|Flèches des bases|Frecce basi|Basispfeile|Setas das bases|基地への矢印|基地方向|기지 방향|基地方向
+ZONE OVERLAY|Color de zonas|Zones en couleur|Colore zone|Zonenfarben|Cor das zonas|エリア色分け|区域着色|구역 색상|區域著色
+POWER-UPS|Mejoras|Bonus|Potenziamenti|Extras|Melhorias|強化アイテム|强化道具|강화 아이템|強化道具
+RANK POP-UPS|Avisos de rank|Variation du rang|Avvisi di rank|Rangänderung|Avisos de rank|ランク変化|难度变化|랭크 변화|難度變化
+BARRIERS|Barreras|Barrières|Barriere|Barrieren|Barreiras|障壁|屏障|장벽|屏障
+INVINCIBILITY BAR|Invencibilidad|Invulnérabilité|Invincibilità|Unverwundbarkeit|Invencibilidade|無敵ゲージ|无敌时间条|무적 게이지|無敵時間條
+NEXT ITEM|Próximo objeto|Prochain objet|Prossimo oggetto|Nächstes Extra|Próximo item|次のアイテム|下一道具|다음 아이템|下一道具
+RANK METER|Medidor de rank|Jauge de rang|Indicatore rank|Ranganzeige|Medidor de rank|ランク表示|难度计|랭크 표시|難度計
+RECENT EVENTS|Últimas acciones|Événements|Eventi recenti|Ereignisse|Eventos recentes|最近の出来事|最近事件|최근 이벤트|最近事件
+STAGE AND BOSS|Fase y jefe|Niveau et boss|Livello e boss|Level und Boss|Fase e chefe|ステージとボス|关卡和首领|스테이지와 보스|關卡和首領
+FM EFFECTS|Efectos FM|Effets FM|Effetti FM|FM-Effekte|Efeitos FM|FM効果音|FM音效|FM 효과음|FM音效
+VOICE / SAMPLES|Voces y muestras|Voix et sons|Voci e campioni|Stimmen / Samples|Vozes e amostras|音声とサンプル|语音和采样|음성 및 샘플|語音和采樣
+MINIMAP|Minimapa|Mini-carte|Minimappa|Minikarte|Minimapa|ミニマップ|小地图|미니맵|小地圖
+ACTION SCREEN|En la partida|Zone de jeu|Area di gioco|Spielfeld|Tela de jogo|プレイ画面|游戏画面|게임 화면|游戲畫面
+SIDE PANEL|Panel lateral|Panneau|Pannello|Seitenfeld|Painel lateral|サイドパネル|侧面板|측면 패널|側面板
+LOCKED|Fijo|Fixe|Fisso|Fest|Fixo|固定|锁定|고정|鎖定
+RESTART STAGE|Reiniciar fase|Rejouer le niveau|Riavvia livello|Neustart Level|Reiniciar fase|再挑戦|重玩关卡|스테이지 재시작|重玩關卡
+JUMP TO STAGE|Ir a fase|Aller au niveau|Vai al livello|Zum Level|Ir à fase|ステージ移動|跳转关卡|스테이지 이동|跳轉關卡
+11 STAGES|11 fases|11 niveaux|11 livelli|11 Level|11 fases|全11面|共11关|11개 스테이지|共11關
+TOP|Aérea|Dessus|Alto|Oben|Aérea|縦|俯视|탑뷰|俯視
+SIDE|Lateral|Profil|Lato|Seite|Lateral|横|横版|횡스크롤|橫版
+SESSION ONLY|Solo esta sesión|Session en cours|Solo sessione|Nur diese Sitzung|Só nesta sessão|今回のみ|仅本次|이번만|僅本次
+NO TRACK|Sin pista|Sans piste|Nessuna traccia|Kein Titel|Sem faixa|曲なし|无曲目|곡 없음|無曲目
+GROUND TARGETS|Blancos terrestres|Cibles au sol|Bersagli a terra|Bodenziele|Alvos terrestres|地上目標|地面目标|지상 표적|地面目標
+GROUND TARGET|Blanco terrestre|Cible au sol|Bersaglio a terra|Bodenziel|Alvo terrestre|地上目標|地面目标|지상 표적|地面目標
+SATELLITES|Satélites|Satellites|Satelliti|Satelliten|Satélites|衛星|卫星|위성|衛星
+BREAKABLE|Destruible|Destructible|Distruttibile|Zerstörbar|Destrutível|破壊可能|可破坏|파괴 가능|可破壞
+WAVE ZONE|Oleadas|Vagues|Ondate|Wellen|Ondas|敵編隊出現|敌群区|편대 구역|敵群區
+NO WAVE|Sin oleadas|Sans vague|No ondate|Wellenfrei|Sem ondas|編隊なし|无敌群|편대 없음|無敵群
+TOP VIEW ONLY|Solo aérea|Vue de dessus|Solo dall'alto|Nur von oben|Só vista aérea|上空のみ|仅俯视|탑뷰만|僅俯視
+CHOOSE|Elegir|Choisir|Scegli|Wählen|Escolher|選択|选择|선택|選擇
+TAB|Pestaña|Onglet|Scheda|Reiter|Aba|タブ|标签|탭|標簽
+ADJUST|Ajustar|Régler|Regola|Ändern|Ajustar|調整|调整|조절|調整
+HOW TO PLAY|Cómo jugar|Comment jouer|Come giocare|Spielanleitung|Como jogar|遊び方|玩法说明|게임 방법|玩法說明
+FULLSCREEN UNAVAILABLE|Pantalla completa no disponible|Plein écran indisponible|Schermo intero non disponibile|Vollbild nicht verfügbar|Tela cheia indisponível|全画面にできません|无法全屏|전체 화면 사용 불가|無法全屏
+V-SYNC UNAVAILABLE|Sin sincronización vertical|Synchro V indisponible|V-Sync non disponibile|V-Sync nicht verfügbar|V-Sync indisponível|垂直同期不可|无法垂直同步|수직 동기 사용 불가|無法垂直同步
+COULD NOT SAVE SETTINGS|Error al guardar ajustes|Échec de sauvegarde|Salvataggio fallito|Speichern fehlgeschlagen|Erro ao salvar|設定保存失敗|无法保存设置|설정 저장 실패|無法保存設置
+INVINCIBLE|Invencible|Invincible|Invincibile|Unbesiegbar|Invencível|無敵|无敌|무적|無敵
+RANK CHANGE|Cambio de rank|Écart de rang|Variazione|Rangwechsel|Mudança|ランク変化|难度变化|랭크 변화|難度變化
+EXTRA LIFE FROM SCORE|Vida extra por puntos|Vie bonus par score|Vita extra per punti|Extraleben durch Punkte|Vida por pontos|得点で残機追加|得分奖励生命|점수로 목숨 추가|得分獎勵生命
+PICKED UP|Recogido|Obtenu|Ottenuto|Erhalten|Coletado|入手|获得|획득|獲得
+LIFE LOST|Vida perdida|Vie perdue|Vita persa|Leben verloren|Vida perdida|残機減少|损失一命|목숨 감소|損失一命
+WALL|Muro|Mur|Muro|Wand|Muro|壁|墙|벽|墻
+GATE|Puerta|Porte|Porta|Tor|Portão|ゲート|门|문|門
+CLOSED|Cerrada|Fermée|Chiusa|Zu|Fechado|閉鎖|关闭|닫힘|關閉
+OPEN|Abierta|Ouverte|Aperta|Offen|Aberto|開放|开启|열림|開啟
+SEC LEFT|s restantes|s restantes|s rimasti|Sek. übrig|s restantes|秒残り|秒剩余|초 남음|秒剩余
+NO CAPSULE|Sin cápsula|Sans capsule|Niente capsula|Keine Kapsel|Sem cápsula|カプセルなし|无胶囊|캡슐 없음|無膠囊
+TRY AGAIN|Reintenta|Réessayer|Riprova|Nochmal|Tente de novo|再挑戦|重试|재시도|重試
+CAPSULE READY|Cápsula lista|Capsule prête|Capsula pronta|Kapsel bereit|Cápsula pronta|カプセル出現|胶囊就绪|캡슐 준비|膠囊就緒
+FOR NEXT DROP|Para la siguiente|Avant le bonus|Al prossimo bonus|Bis zum Extra|Para o próximo|次の報酬まで|距离下次掉落|다음 보상까지|距離下次掉落
+MORE|más|de plus|altri|mehr|mais|残り|个|개 더|個
+DESTROY|Destruye|Détruire|Distruggi|Zerstöre|Destrua|破壊|击毁|파괴|擊毀
+COLLECT|Recoge|Ramasser|Raccogli|Sammeln|Colete|回収|拾取|획득|拾取
+OPEN CAPSULE|Abre la cápsula|Ouvrir capsule|Apri capsula|Kapsel öffnen|Abra a cápsula|カプセルを撃つ|打开胶囊|캡슐 열기|打開膠囊
+NEXT POWER-UP|Próxima mejora|Prochain bonus|Prossimo bonus|Nächstes Extra|Próxima melhoria|次の強化|下一强化|다음 강화|下一強化
+OR|O|OU|O|ODER|OU|または|或|또는|或
+NEXT CARRIER|Próximo transporte|Prochain porteur|Prossimo vettore|Nächster Träger|Próximo portador|次の輸送機|下一运输机|다음 수송기|下一運輸機
+FINAL BASE|Base final|Base finale|Base finale|Endbasis|Base final|最終基地|最终基地|최종 기지|最終基地
+VULNERABLE|Vulnerable|Vulnérable|Vulnerabile|Angreifbar|Vulnerável|攻撃可能|可攻击|공격 가능|可攻擊
+CLEARED|Superado|Terminé|Superato|Geschafft|Concluído|クリア|完成|완료|完成
+SECTOR|Sector|Secteur|Settore|Sektor|Setor|区画|区域|구역|區域
+LIMIT|Límite|Limite|Limite|Limit|Limite|上限|上限|한도|上限
+MIDBOSSES|Subjefes|Mini-boss|Mini boss|Zwischenbosse|Subchefes|中ボス|中首领|중간 보스|中首領
+MIDBOSS|Subjefe|Mini-boss|Mini boss|Zwischenboss|Subchefe|中ボス|中首领|중간 보스|中首領
+SIDE VIEW|Lateral|Profil|Laterale|Seitenansicht|Lateral|横スクロール|横版|횡스크롤|橫版
+TOP VIEW|Aérea|Dessus|Dall'alto|Draufsicht|Aérea|上空視点|俯视|탑뷰|俯視
+SOLID ROOF|Azotea|Toit solide|Tetto|Dach|Terraço|屋上|屋顶|옥상|屋頂
+SOLID WALL|Muro sólido|Mur solide|Muro solido|Feste Wand|Muro sólido|壁|实墙|벽|實墻
+NO WRAP|Sin bucle|Zone fermée|Area chiusa|Grenze|Sem volta|端あり|有边界|경계 있음|有邊界
+FIXED WALL|Muro fijo|Mur fixe|Muro fisso|Feste Wand|Muro fixo|固定壁|固定墙|고정 벽|固定墻
+MOVING WALL|Muro móvil|Mur mobile|Muro mobile|Bewegliche Wand|Muro móvel|移動壁|移动墙|이동 벽|移動墻
+CORE|Núcleo|Cœur|Nucleo|Kern|Núcleo|コア|核心|핵|核心
+1-UP IN|Vida en|Vie dans|Vita fra|Leben in|Vida em|次の残機|奖励生命|목숨까지|獎勵生命
+PTS|Pts|Pts|Pt|Pkt|Pts|点|分|점|分
+ZOOM|Zoom|Zoom|Zoom|Zoom|Zoom|拡大|缩放|확대|縮放
+CORE SHIELDED|Núcleo blindado|Cœur protégé|Nucleo protetto|Kern geschützt|Núcleo protegido|コア防御中|核心有护盾|핵 보호 중|核心有護盾
+UPPER TURRET|Torreta superior|Tourelle haute|Torretta alta|Oberes Geschütz|Torre superior|上部砲台|上方炮台|상부 포탑|上方炮臺
+LOWER TURRET|Torreta inferior|Tourelle basse|Torretta bassa|Unteres Geschütz|Torre inferior|下部砲台|下方炮台|하부 포탑|下方炮臺
+ENERGY|Energía|Énergie|Energia|Energie|Energia|耐久力|能量|에너지|能量
+INCOMING|En camino|En approche|In arrivo|Im Anflug|Chegando|接近中|接近中|접근 중|接近中
+TURRETS|Torretas|Tourelles|Torrette|Geschütze|Torres|砲台|炮台|포탑|炮臺
+PHASE 1|Fase 1|Phase 1|Fase 1|Phase 1|Fase 1|第1形態|形态1|1단계|形態1
+PHASE 2|Fase 2|Phase 2|Fase 2|Phase 2|Fase 2|第2形態|形态2|2단계|形態2
+DISK BOOT|Arranque|Démarrage|Avvio|Diskettenstart|Inicialização|起動|启动|시동|啟動
+DISK 2|Disco 2|Disque 2|Disco 2|Diskette 2|Disco 2|ディスク2|磁盘2|디스크 2|磁盤2
+READING|Leyendo|Lecture|Lettura|Lesen|Lendo|読込中|读取中|읽는 중|讀取中
+NOW LOADING|Cargando|Chargement|Caricamento|Lädt|Carregando|ロード中|加载中|불러오는 중|加載中
+A / START / ENTER TO SKIP|A / Start / Intro para saltar|A / Start / Entrée pour passer|A / Start / Invio per saltare|A / Start / Enter überspringt|A / Start / Enter para pular|A / Start / Enter でスキップ|按 A / Start / Enter 跳过|A / Start / Enter 건너뛰기|按 A / Start / Enter 跳過

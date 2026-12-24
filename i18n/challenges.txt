@@ -1,0 +1,26 @@
+ORIGINAL|Original|Original|Originale|Original|Original|オリジナル|原版|오리지널|原版
+LIGHT ASSISTS|Ayudas básicas|Aides de base|Aiuti base|Basis-Hilfen|Ajuda básica|かんたん補助|基础辅助|기본 지원|基礎輔助
+ENHANCED|Mejorado|Amélioré|Potenziato|Erweitert|Aprimorado|強化版|增强版|강화|增強版
+RELAXED|Relajado|Détente|Relax|Entspannt|Relaxado|リラックス|休闲|편안하게|休閒
+CHANGE PRESET|Cambiar perfil|Changer de profil|Cambia profilo|Profil wechseln|Trocar perfil|設定を切り替え|切换预设|프리셋 변경|切換預設
+EXTRA MODES|Modos extra|Modes bonus|Modalità extra|Extramodi|Modos extras|エクストラモード|额外模式|추가 모드|額外模式
+1CC SIDE ONLY|1CC horizontal|1CC horizontal|1CC orizzontale|1CC horizontal|1CC horizontal|1CC 横のみ|1CC 仅横版|1CC 횡스크롤|1CC 僅橫版
+1CC TOP ONLY|1CC aéreo|1CC vue de dessus|1CC vista dall'alto|1CC Draufsicht|1CC vista superior|1CC 上空のみ|1CC 仅俯视|1CC 탑 뷰|1CC 僅俯視
+RANKINGS|Clasificaciones|Classements|Classifiche|Ranglisten|Classificações|ランキング|排行榜|순위표|排行榜
+ONE CREDIT|Un solo crédito|Un seul crédit|Un solo credito|Ein Kredit|Um só crédito|ワンクレジット|一币通关|원 코인|一幣通關
+LOCAL TOP 10|10 mejores marcas locales|Top 10 local|Top 10 locale|Lokale Top 10|Top 10 local|ローカル上位10件|本地前十名|로컬 상위 10명|本機前十名
+NORMAL  /  3 SHIPS|Normal  /  3 naves|Normal  /  3 vaisseaux|Normale  /  3 navi|Normal  /  3 Schiffe|Normal  /  3 naves|ノーマル  /  3機|普通  /  3 架战机|보통  /  기체 3대|普通  /  3 架戰機
+NO CONTINUES|Sin continuaciones|Sans continuer|Nessuna continuazione|Kein Fortsetzen|Sem continuações|コンティニューなし|无法续关|이어하기 없음|無法續關
+NO ASSISTS OR CHEATS|Sin ayudas ni trucos|Sans aides ni triche|Senza aiuti o trucchi|Ohne Hilfen oder Cheats|Sem ajudas ou truques|補助・チートなし|无辅助或作弊|지원 및 치트 없음|無輔助或作弊
+NO REWIND|Sin rebobinado|Sans rembobinage|Senza riavvolgimento|Kein Zurückspulen|Sem retrocesso|巻き戻しなし|无法回溯|되감기 없음|無法倒轉
+ONE TABLE PER ROUTE|Una tabla por recorrido|Un tableau par parcours|Una tabella per percorso|Eine Liste pro Route|Uma tabela por percurso|コース別ランキング|每条路线单独排名|코스별 순위표|每條路線單獨排名
+HIGHEST SCORE FIRST|Gana la mayor puntuación|Meilleur score en tête|Punteggio più alto in testa|Höchste Punktzahl zuerst|Maior pontuação primeiro|スコアの高い順|按分数从高到低|점수가 높은 순|依分數由高至低
+TIES GO TO THE LATER STAGE|En empate gana quien llegue más lejos|À égalité, le niveau atteint départage|A parità di punti vince chi va più lontano|Bei Gleichstand zählt der Fortschritt|No empate vence quem avançou mais|同点なら到達ステージ順|同分时进度更远者优先|동점이면 더 멀리 간 순|同分時進度更遠者優先
+ALL = ROUTE CLEARED|ALL = recorrido completado|ALL = parcours terminé|ALL = percorso completato|ALL = Route geschafft|ALL = percurso completo|ALL = 全ステージクリア|ALL = 路线通关|ALL = 코스 클리어|ALL = 路線通關
+PILOT NAME|Nombre del piloto|Nom du pilote|Nome pilota|Pilotenname|Nome do piloto|パイロット名|飞行员姓名|파일럿 이름|飛行員姓名
+TYPE OR USE THE ON-SCREEN KEYBOARD|Escribe o usa el teclado en pantalla|Saisis ton nom ou utilise le clavier virtuel|Scrivi o usa la tastiera su schermo|Tippen oder Bildschirmtastatur nutzen|Digite ou use o teclado na tela|キーボードか画面のキーで入力|直接输入或使用屏幕键盘|키보드 또는 화면 키로 입력|直接輸入或使用螢幕鍵盤
+ENTER A NAME|Introduce un nombre|Entre un nom|Inserisci un nome|Namen eingeben|Digite um nome|名前を入力してください|请输入姓名|이름을 입력하세요|請輸入姓名
+DELETE|Borrar|Effacer|Cancella|Löschen|Apagar|削除|删除|삭제|刪除
+QUIT RUN|Abandonar partida|Abandonner|Abbandona|Aufgeben|Abandonar partida|挑戦をやめる|放弃本局|도전 포기|放棄本局
+QUIT WITHOUT SAVING?|¿Salir sin guardar la marca?|Quitter sans enregistrer le score ?|Uscire senza salvare il punteggio?|Ohne Wertung beenden?|Sair sem salvar a pontuação?|記録を残さずに終了しますか？|放弃保存成绩并退出？|기록을 저장하지 않고 종료할까요?|放棄儲存成績並退出？
+COULD NOT SAVE RANKING|No se pudo guardar la marca|Enregistrement du score impossible|Salvataggio punteggio fallito|Ergebnis nicht gespeichert|Falha ao salvar o recorde|記録を保存できません|无法保存成绩|기록을 저장할 수 없습니다|無法儲存成績

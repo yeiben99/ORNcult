@@ -1,0 +1,4 @@
+Could not read how-to-play.webp.|No se pudo leer how-to-play.webp.|Lecture impossible de how-to-play.webp.|Impossibile leggere how-to-play.webp.|Fehler beim Lesen von how-to-play.webp.|Falha ao ler how-to-play.webp.|how-to-play.webp を読み込めません。|无法读取 how-to-play.webp。|how-to-play.webp 읽기 실패.|無法讀取 how-to-play.webp。
+OFFLINE|Inactivo|Inactif|Inattivo|Inaktiv|Inativo|停止中|未启用|비활성|未啟用
+INF|Inf|Inf|Inf|Unb|Inf|無限|无限|무한|無限
+DIRECT|Directo|Direct|Diretto|Direkt|Direto|ダイレクト|直出|직접|直出

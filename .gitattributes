@@ -1,0 +1,4 @@
+* -text
+*.webp binary
+*.bdf -diff
+*.bgr binary

@@ -1,0 +1,43 @@
+DOWN|Caída|Détruite|Distrutta|Zerstört|Destruída|撃破|已毁|파괴|已毀
+READY|Listo|Prêt|Pronto|Bereit|Pronto|準備完了|就绪|준비|就緒
+HITS LEFT|impactos más|coups requis|colpi ancora|Treffer nötig|tiros restantes|発必要|次命中|발 필요|次命中
+HIT LEFT|impacto más|coup requis|colpo ancora|Treffer nötig|tiro restante|発必要|次命中|발 필요|次命中
+SATELLITE|Satélite|Satellite|Satellite|Satellit|Satélite|衛星|卫星|위성|衛星
+SAT SPEED|Vel. satélite|Vit. satellite|Vel. satellite|Sat.-Tempo|Vel. satélite|衛星速度|卫星速度|위성 속도|衛星速度
+SAT SPEED / NO SATELLITE|Velocidad sin satélite|Vitesse sans satellite|Velocità senza satellite|Tempo ohne Satellit|Velocidade sem satélite|衛星なしで速度取得|没有卫星，速度无效|위성 없이 속도 획득|沒有衛星，速度無效
+AND EQUIPMENT|y equipo|et équipement|e dotazione|und Ausrüstung|e equipamento|と装備|和装备|및 장비|和裝備
+STARTED|iniciada|lancé|iniziato|gestartet|iniciada|開始|开始|시작|開始
+SIDE VIEW EQUIPMENT|Equipo lateral|Équipement de profil|Armi laterali|Seitenausrüstung|Equipamento lateral|横画面の装備|横版装备|횡스크롤 장비|橫版裝備
+TOP VIEW EQUIPMENT|Equipo aéreo|Équipement aérien|Armi aeree|Luftausrüstung|Equipamento aéreo|上空の装備|俯视装备|탑뷰 장비|俯視裝備
+LIFE AND WEAPON LOST|Vida y arma perdidas|Vie et arme perdues|Vita e arma perse|Leben und Waffe verloren|Vida e arma perdidas|残機と武器を喪失|失去生命和武器|목숨과 무기 상실|失去生命和武器
+SATELLITE AND WEAPON|Satélite y arma|Satellite et arme|Satellite e arma|Satellit und Waffe|Satélite e arma|衛星と武器|卫星和武器|위성과 무기|衛星和武器
+SATELLITE AND LIFE|Satélite y vida|Satellite et vie|Satellite e vita|Satellit und Leben|Satélite e vida|衛星と残機|卫星和生命|위성과 목숨|衛星和生命
+SATELLITE LOST|Satélite perdido|Satellite perdu|Satellite perso|Satellit verloren|Satélite perdido|衛星喪失|失去卫星|위성 상실|失去衛星
+LASER LOST|Láser perdido|Laser perdu|Laser perso|Laser verloren|Laser perdido|レーザー喪失|失去激光|레이저 상실|失去激光
+HUNT LOST|Hunt perdido|Hunt perdu|Hunt perso|Hunt verloren|Hunt perdido|ハント喪失|失去追踪炮|헌트 상실|失去追蹤炮
+GUNS LOST|Armas perdidas|Armes perdues|Armi perse|Waffen verloren|Armas perdidas|武器喪失|失去武器|무기 상실|失去武器
+SPARE LIVES CHANGED|Cambio de reservas|Réserve modifiée|Riserve cambiate|Reserve geändert|Mudança de reservas|残機変化|剩余生命变化|예비기 변화|剩余生命變化
+BASE DESTROYED|Base destruida|Base détruite|Base distrutta|Basis zerstört|Base destruída|基地撃破|摧毁基地|기지 파괴|摧毀基地
+WEAK POINT|Punto débil|Point faible|Punto debole|Schwachpunkt|Ponto fraco|弱点|弱点|약점|弱點
+SOON|Pronto|Bientôt|Presto|Bald|Em breve|まもなく|即将|곧|即將
+SELECT VIDEO|Elige vídeo|Choix vidéo|Scegli video|Video wählen|Escolher vídeo|動画選択|选择视频|영상 선택|選擇視頻
+HOLD A|Mantén A|Maintenir A|Tieni A|A halten|Segure A|A長押し|按住A|A 길게|按住A
+VIDEO CONTROLS|Controles del vídeo|Commandes vidéo|Comandi video|Videosteuerung|Controles de vídeo|動画操作|视频操作|영상 조작|視頻操作
+BACK TO TITLE|Volver al título|Retour au titre|Torna al titolo|Zum Titel|Voltar ao título|タイトルへ|返回标题|타이틀로|返回標題
+VIDEO|Vídeo|Vidéo|Video|Video|Vídeo|動画|视频|영상|視頻
+BACK TO VIDEOS|Volver a vídeos|Choix vidéo|Torna ai video|Zu den Videos|Voltar aos vídeos|動画一覧へ|返回视频|영상 목록|返回視頻
+DESTROY ALL 4 BASES|Destruye las 4 bases|Détruis les 4 bases|Distruggi le 4 basi|Zerstöre alle 4 Basen|Destrua as 4 bases|基地を4つ破壊しよう|摧毁全部4座基地|기지 4곳을 모두 파괴|摧毀全部4座基地
+FIND A, B, C AND D ON YOUR RADAR|Busca A, B, C y D en el radar|Repère A, B, C et D sur le radar|Trova A, B, C e D sul radar|Suche A, B, C und D auf dem Radar|Ache A, B, C e D no radar|レーダーでA、B、C、Dを探そう|在雷达上找到 A、B、C、D|레이더에서 A, B, C, D 찾기|在雷達上找到 A、B、C、D
+PRESS FIRE|Pulsa disparo|Appuie sur tir|Premi fuoco|Drücke Feuer|Aperte o tiro|ショットを押そう|按射击键|발사 버튼 누르기|按射擊鍵
+YOU ALSO DROP AN AIR-TO-GROUND BOMB|También lanzas una bomba aire-tierra|Tu largues aussi une bombe air-sol|Sganci anche una bomba aria-terra|Du wirfst auch eine Bodenbombe ab|Você também lança uma bomba ar-terra|同時に対地爆弾も投下する|还会同时投下空对地炸弹|공대지 폭탄도 함께 투하|還會同時投下空對地炸彈
+KEEP FIRING|Sigue disparando|Continue de tirer|Continua a sparare|Schieße weiter|Continue atirando|撃ち続けよう|持续射击|계속 발사|持續射擊
+BOMB GROUND ENEMIES AND BASE CORES|Bombardea enemigos de tierra y núcleos|Bombe les cibles au sol et les cœurs|Bombarda nemici a terra e nuclei|Bombardiere Bodenziele und Kerne|Bombardeie alvos no solo e núcleos|地上の敵と基地のコアを爆撃|轰炸地面敌人和基地核心|지상 적과 기지 핵에 폭탄 투하|轟炸地面敵人和基地核心
+1 DOWN, 3 TO GO|Una menos, quedan 3|Une détruite, reste 3|Una distrutta, ne restano 3|Eine weg, noch 3|Uma a menos, faltam 3|1つ破壊、残り3つ|已摧毁1座，还剩3座|1곳 파괴, 3곳 남음|已摧毀1座，還剩3座
+DESTROY ALL FOUR TO MOVE ON|Destruye las cuatro para avanzar|Détruis les quatre pour avancer|Distruggile tutte per proseguire|Zerstöre alle vier, um weiterzukommen|Destrua as quatro para avançar|4つ全部壊すと次へ進める|摧毁全部四座即可前进|4곳 모두 파괴하면 다음 단계|摧毀全部四座即可前進
+DODGE AND SURVIVE|Esquiva y sobrevive|Esquive et survis|Schiva e sopravvivi|Weiche aus und überlebe|Desvie e sobreviva|避けて生き残ろう|躲避并生存|피하고 살아남기|躲避并生存
+AVOID WALLS AND ENEMY FIRE|Evita los muros y el fuego enemigo|Évite les murs et les tirs ennemis|Evita muri e fuoco nemico|Meide Wände und feindliche Schüsse|Evite os muros e os tiros inimigos|壁や敵弾に当たらないように|避开墙壁和敌人的炮火|벽과 적탄을 피하세요|避開墻壁和敵人的炮火
+REACH THE BOSS|Llega al jefe|Atteins le boss|Raggiungi il boss|Erreiche den Boss|Chegue ao chefe|ボスを目指そう|抵达首领处|보스에게 도달|抵達首領處
+DEFEAT IT TO CLEAR THE STAGE|Derrótalo para superar la fase|Bats-le pour terminer le niveau|Sconfiggilo per superare il livello|Besiege ihn für den Levelabschluss|Derrote-o para concluir a fase|倒せばステージクリア|击败首领即可过关|보스를 쓰러뜨리면 클리어|擊敗首領即可過關
+GROUND ENEMY|Enemigo terrestre|Ennemi au sol|Nemico a terra|Bodengegner|Inimigo no solo|地上の敵|地面敌人|지상 적|地面敵人
+BOMB|Bomba|Bombe|Bomba|Bombe|Bomba|爆弾|炸弹|폭탄|炸彈
+BASE CORE|Núcleo|Cœur|Nucleo|Kern|Núcleo|基地コア|基地核心|기지 핵|基地核心

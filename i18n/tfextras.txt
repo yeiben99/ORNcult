@@ -1,0 +1,50 @@
+RESETS STAGE PROGRESS AND REWIND|Reinicia la fase y el rebobinado|Réinitialise le niveau et le retour arrière|Azzera livello e riavvolgimento|Setzt Level und Rücklauf zurück|Reinicia a fase e o retrocesso|進行と巻き戻しをリセット|重置关卡进度和回溯|진행과 되감기 초기화|重置關卡進度和回溯
+KEEPS LIVES, SCORE AND EQUIPMENT|Mantiene vidas, puntos y equipo|Conserve vies, score et équipement|Mantiene vite, punti e dotazione|Leben, Punkte und Ausrüstung bleiben|Mantém vidas, pontos e equipamento|残機、得点、装備を維持|保留生命、分数和装备|목숨, 점수, 장비 유지|保留生命、分數和裝備
+DASHED SHIP MEANS INVINCIBLE|Trazo discontinuo si eres invencible|Pointillés si invincible|Tratteggio se invincibile|Gestrichelt bei Unverwundbarkeit|Tracejado indica invencibilidade|自機が点線なら無敵|虚线表示无敌|점선은 무적 상태|虛線表示無敵
+A TO RESET|A para restablecer|A pour réinitialiser|A per ripristinare|A zum Zurücksetzen|A para restaurar|Aで初期化|按A重置|A 초기화|按A重置
+ENTER TO RESET|Intro para restablecer|Entrée pour réinitialiser|Invio per ripristinare|Enter zum Zurücksetzen|Enter para restaurar|Enterで初期化|按Enter重置|Enter 초기화|按Enter重置
+A TO SELECT STAGE|A para elegir fase|A pour choisir le niveau|A per scegliere il livello|A zur Levelwahl|A para escolher fase|Aでステージ選択|按A选关|A 스테이지 선택|按A選關
+ENTER TO SELECT STAGE|Intro para elegir fase|Entrée pour choisir le niveau|Invio per scegliere il livello|Enter zur Levelwahl|Enter para escolher fase|Enterでステージ選択|按Enter选关|Enter 스테이지 선택|按Enter選關
+PREVIEW PLAYING|Preescucha activa|Écoute en cours|Anteprima attiva|Vorschau läuft|Prévia tocando|試聴中|正在试听|미리 듣는 중|正在試聽
+TURN ON PREVIEW TO LISTEN|Activa la preescucha para oírlo|Activer la préécoute|Attiva l'anteprima per ascoltare|Vorschau zum Anhören einschalten|Ative a prévia para ouvir|試聴を有効にする|开启试听|미리 듣기 켜기|開啟試聽
+HOLD VIEW TO CHECK THE RESULT|Mantén View para ver el resultado|Maintenir View pour voir le résultat|Tieni View per vedere il risultato|View halten für Vorschau|Segure View para ver o resultado|View長押しで確認|按住View查看效果|View 길게 눌러 확인|按住View查看效果
+HOLD TAB TO CHECK THE RESULT|Mantén Tab para ver el resultado|Maintenir Tab pour voir le résultat|Tieni Tab per vedere il risultato|Tab halten für Vorschau|Segure Tab para ver o resultado|Tab長押しで確認|按住Tab查看效果|Tab 길게 눌러 확인|按住Tab查看效果
+FIRE SERPENT|Serpiente de fuego|Serpent de feu|Serpente di fuoco|Feuerschlange|Serpente de fogo|炎の大蛇|火蛇|화염 뱀|火蛇
+UNUSED ENEMY  /  0F|Enemigo descartado / 0F|Ennemi inutilisé / 0F|Nemico scartato / 0F|Verworfener Gegner / 0F|Inimigo descartado / 0F|未使用の敵 / 0F|未使用的敌人 / 0F|미사용 적 / 0F|未使用的敵人 / 0F
+THE FIRE SERPENT|La serpiente de fuego|Le serpent de feu|Il serpente di fuoco|Die Feuerschlange|A serpente de fogo|炎の大蛇|火蛇|화염 뱀|火蛇
+PLATFORMS|Plataformas|Plateformes|Piattaforme|Plattformen|Plataformas|足場|平台|발판|平臺
+UNUSED VARIANT  /  2B|Variante descartada / 2B|Variante inutilisée / 2B|Variante scartata / 2B|Unbenutzte Variante / 2B|Variante descartada / 2B|未使用の動作 / 2B|未使用的变体 / 2B|미사용 동작 / 2B|未使用的變體 / 2B
+THE OTHER WAY DOWN|También podían bajar|La descente oubliée|Anche in discesa|Es ging auch abwärts|Também podiam descer|下がる足場|也能下降的平台|내려가는 발판|也能下降的平臺
+ERROR SCREEN|Pantalla de error|Écran d'erreur|Schermo di errore|Fehlerbildschirm|Tela de erro|エラー画面|错误画面|오류 화면|錯誤畫面
+DIAGNOSTICS  /  51DC8|Diagnóstico / 51DC8|Diagnostic / 51DC8|Diagnosi / 51DC8|Diagnose / 51DC8|Diagnóstico / 51DC8|診断 / 51DC8|诊断 / 51DC8|진단 / 51DC8|診斷 / 51DC8
+HIDDEN KEYS|Teclas ocultas|Touches cachées|Tasti nascosti|Geheime Tasten|Teclas ocultas|隠しキー|隐藏按键|숨겨진 키|隱藏按鍵
+ORIGINAL HARDWARE  /  KEYBOARD|Máquina original / Teclado|Matériel original / Clavier|Hardware originale / Tastiera|Originalgerät / Tastatur|Hardware original / Teclado|実機 / キーボード|原版硬件 / 键盘|실제 기기 / 키보드|原版硬件 / 鍵盤
+PAUSE SHORTCUTS|Atajos en pausa|Raccourcis en pause|Scorciatoie in pausa|Kürzel in der Pause|Atalhos na pausa|ポーズ中の操作|暂停快捷键|일시 정지 단축키|暫停快捷鍵
+TWO STICKS|Dos mandos|Deux manettes|Due joystick|Zwei Joysticks|Dois controles|2本のスティック|双摇杆|조이스틱 두 개|雙搖桿
+ORIGINAL HARDWARE  /  58F3A|Máquina original / 58F3A|Matériel original / 58F3A|Hardware originale / 58F3A|Originalgerät / 58F3A|Hardware original / 58F3A|実機 / 58F3A|原版硬件 / 58F3A|실제 기기 / 58F3A|原版硬件 / 58F3A
+TWO STICKS, ONE SHIP|Dos mandos y una nave|Deux manettes pour un vaisseau|Due joystick per una nave|Zwei Joysticks, ein Schiff|Dois controles, uma nave|2本のスティックで1機を操作|双摇杆控制一架战机|조이스틱 두 개로 한 기체 조종|雙搖桿控制一架戰機
+COMBAT SIMULATION|Simulación de combate|Simulation de combat|Simulazione|Kampfsimulation|Simulação de combate|戦闘シミュレーション|战斗模拟|전투 시뮬레이션|戰斗模擬
+NEXT INBOUND|Siguiente|En approche|In arrivo|Im Anflug|Chegando|次が接近中|下一条接近|다음 적 접근|下一條接近
+SERPENTS DEFEATED|Serpientes vencidas|Serpents vaincus|Serpenti sconfitti|Besiegte Schlangen|Serpentes vencidas|撃破数|已击败火蛇|쓰러뜨린 뱀|已擊敗火蛇
+ENDLESS MODE  /  UNLIMITED SHIPS|Modo sin fin / Vidas infinitas|Mode sans fin / Vies infinies|Senza fine / Vite infinite|Endlosmodus / Unendlich Leben|Sem fim / Vidas infinitas|無限モード / 残機無限|无尽模式 / 无限生命|무한 모드 / 무한 목숨|無盡模式 / 無限生命
+A NEW SERPENT FOLLOWS EACH KILL.|Tras cada baja llega otra serpiente.|Un autre serpent arrive après chaque mort.|Ogni serpente battuto lascia il posto a un altro.|Nach jedem Sieg kommt eine neue Schlange.|Uma nova serpente surge a cada vitória.|倒すたびに次の大蛇が出現。|每击败一条火蛇就会出现下一条。|한 마리씩 쓰러뜨릴 때마다 새 뱀이 등장합니다.|每擊敗一條火蛇就會出現下一條。
+X       FIRE     A  FULL AUTO|X  Disparo   A  Automático|X Tir   A Tir auto|X Fuoco   A Automatico|X Feuer   A Dauerfeuer|X Tiro   A Automático|X 射撃   A 連射|X 射击   A 连射|X 발사   A 연사|X 射擊   A 連射
+Z       FIRE|Z  Disparo|Z Tir|Z Fuoco|Z Feuer|Z Tiro|Z 射撃|Z 射击|Z 발사|Z 射擊
+START   EXIT SIMULATION|Start  Salir de la simulación|Start Quitter la simulation|Start Esci dalla simulazione|Start Simulation verlassen|Start Sair da simulação|Start 終了|Start 退出模拟|Start 시뮬레이션 종료|Start 退出模擬
+P       EXIT SIMULATION|P  Salir de la simulación|P Quitter la simulation|P Esci dalla simulazione|P Simulation verlassen|P Sair da simulação|P 終了|P 退出模拟|P 시뮬레이션 종료|P 退出模擬
+2A  /  RISES|2A / Sube|2A / Monte|2A / Sale|2A / Steigt|2A / Sobe|2A / 上昇|2A / 上升|2A / 상승|2A / 上升
+2B  /  FALLS|2B / Baja|2B / Descend|2B / Scende|2B / Sinkt|2B / Desce|2B / 下降|2B / 下降|2B / 하강|2B / 下降
+PORT 1|Puerto 1|Port 1|Porta 1|Port 1|Porta 1|端子1|接口1|포트 1|接口1
+PORT 2|Puerto 2|Port 2|Porta 2|Port 2|Porta 2|端子2|接口2|포트 2|接口2
+CUT CONTENT JOURNAL|Diario de descartes|Contenu coupé|Contenuti scartati|Gestrichene Inhalte|Diário de descartes|未使用資料集|删减内容日志|삭제 자료집|刪減內容日志
+RANK BIBLE|Guía de rank|Guide du rang|Guida al rank|Ranghandbuch|Guia de rank|ランク解説|难度指南|랭크 가이드|難度指南
+CHAPTER|Capítulo|Chapitre|Capitolo|Kapitel|Capítulo|章|章节|장|章節
+ENTRY|Entrada|Fiche|Voce|Eintrag|Entrada|項目|条目|항목|條目
+CHANGE TAB|Pestaña|Onglet|Scheda|Reiter|Trocar aba|タブ切替|切换标签|탭 변경|切換標簽
+A     FIGHT SERPENT|A  Luchar contra la serpiente|A Affronter le serpent|A Sfida il serpente|A Schlange bekämpfen|A Enfrentar serpente|A 大蛇と戦う|A 挑战火蛇|A 뱀과 싸우기|A 挑戰火蛇
+ENTER   FIGHT SERPENT|Intro  Luchar contra la serpiente|Entrée Affronter le serpent|Invio Sfida il serpente|Enter Schlange bekämpfen|Enter Enfrentar serpente|Enter 大蛇と戦う|Enter 挑战火蛇|Enter 뱀과 싸우기|Enter 挑戰火蛇
+ENDLESS  /  START TO EXIT|Sin fin / Start para salir|Sans fin / Start pour sortir|Infinito / Start per uscire|Endlos / Start beendet|Sem fim / Start para sair|無限 / Startで終了|无尽 / Start退出|무한 / Start 종료|無盡 / Start退出
+ENDLESS  /  P TO EXIT|Sin fin / P para salir|Sans fin / P pour sortir|Infinito / P per uscire|Endlos / P beendet|Sem fim / P para sair|無限 / Pで終了|无尽 / P退出|무한 / P 종료|無盡 / P退出
+COULD NOT LOAD ARENA|Error al cargar la arena|Échec du chargement|Errore di caricamento|Arena nicht geladen|Erro ao carregar arena|読み込み失敗|场地加载失败|전투장 로드 실패|場地加載失敗
+LOADING ARENA|Cargando arena|Chargement|Caricamento|Arena lädt|Carregando|読み込み中|正在加载场地|전투장 로딩 중|正在加載場地
+UP/DOWN|Arriba/Abajo|Haut/Bas|Su/Giù|Hoch/Runter|Cima/Baixo|上下|上下|위/아래|上下

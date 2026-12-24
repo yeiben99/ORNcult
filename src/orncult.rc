@@ -1,0 +1,29 @@
+#include <winver.h>
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileVersion", "1.0.0.0\0"
+            VALUE "ProductVersion", "1.0.0\0"
+            VALUE "CompanyName", "yeiben99\0"
+            VALUE "ProductName", "ORNcult\0"
+#ifdef LAUNCHER
+            VALUE "FileDescription", "ORNcult - Thunder Force II launcher\0"
+            VALUE "OriginalFilename", "Launcher.exe\0"
+#else
+            VALUE "FileDescription", "ORNcult - Thunder Force II for Windows\0"
+            VALUE "OriginalFilename", "ThunderForceII.exe\0"
+#endif
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

@@ -1,0 +1,62 @@
+QUICK START|Inicio rápido|Départ rapide|Guida rapida|Schnellstart|Início rápido|入門|快速入门|빠른 시작|快速入門
+THE METER|El medidor|La jauge|Indicatore|Anzeige|Medidor|メーター|难度计|게이지|難度計
+WHAT IS RANK?|¿Qué es el rank?|Qu'est-ce que le rang ?|Cos'è il rank?|Was ist der Rang?|O que é o rank?|ランクとは？|什么是动态难度？|랭크란?|什么是動態難度？
+STAGE PAIRS|Parejas de fases|Paires de niveaux|Coppie di livelli|Levelpaare|Pares de fases|ステージの組|关卡配对|스테이지 쌍|關卡配對
+FACTOR|Factor|Facteur|Fattore|Faktor|Fator|要素|因素|요소|因素
+ELEVEN STAGES, SIX STEPS|Once fases, seis escalones|Onze niveaux, six paliers|Undici livelli, sei gradini|Elf Level, sechs Stufen|Onze fases, seis degraus|全11面を6段階に分類|十一关，六个梯度|11개 스테이지와 6단계|十一關，六個梯度
+YOUR STARTING SETTING|Tu ajuste inicial|Réglage initial|Impostazione iniziale|Deine Startoption|Ajuste inicial|開始時の設定|初始设置|초기 설정|初始設置
+SPARE LIVES|Vidas de reserva|Vies en réserve|Vite di riserva|Reserveleben|Vidas de reserva|予備機|备用机|예비기|備用機
+COUNT THE PAIRS|Cuenta las parejas|Compter les paires|Conta le coppie|Paare zählen|Conte os pares|2機で1組|每两架一组|두 대씩 계산|每兩架一組
+FACTORS 4 AND 5|Factores 4 y 5|Facteurs 4 et 5|Fattori 4 e 5|Faktoren 4 und 5|Fatores 4 e 5|要素4と5|因素4和5|요소 4와 5|因素4和5
+WHICH PICKUPS COUNT?|¿Qué objetos cuentan?|Quels objets comptent ?|Quali oggetti contano?|Welche Extras zählen?|Quais itens contam?|有効なアイテムは？|哪些道具有效？|어떤 아이템이 영향을 줄까?|哪些道具有效？
+LOSING A LIFE|Perder una vida|Perte de vie|Perdere una vita|Lebensverlust|Perder uma vida|ミスした時|损失生命|목숨 손실|損失生命
+WORKED EXAMPLE|Ejemplo|Exemple|Esempio|Beispiel|Exemplo|計算例|实例|계산 예시|實例
+WHY DID RANK DROP?|¿Por qué ha bajado el rank?|Pourquoi le rang baisse-t-il ?|Perché è sceso il rank?|Warum fiel der Rang?|Por que o rank caiu?|なぜ下がった？|难度为何下降？|왜 랭크가 낮아졌을까?|難度為何下降？
+TOP VIEW WAVES|Oleadas aéreas|Vagues aériennes|Ondate aeree|Luftwellen|Ondas aéreas|上空の編隊|俯视敌群|탑뷰 편대|俯視敵群
+WHEN CAN A WAVE APPEAR?|¿Cuándo aparece una oleada?|Quand arrive une vague ?|Quando arriva un'ondata?|Wann kommt eine Welle?|Quando chega uma onda?|編隊が現れる条件は？|敌群何时出现？|편대는 언제 등장할까?|敵群何時出現？
+ENEMY BULLETS|Balas enemigas|Tirs ennemis|Proiettili nemici|Gegnerschüsse|Balas inimigas|敵弾|敌弹|적탄|敵彈
+BOTH VIEWS|Ambas vistas|Les deux vues|Entrambe le viste|Beide Ansichten|Ambas as vistas|両視点|两种视角|두 시점|兩種視角
+WHEN DO SHOTS GET FASTER?|¿Cuándo se aceleran las balas?|Quand les tirs accélèrent-ils ?|Quando accelerano i colpi?|Wann werden Schüsse schneller?|Quando as balas aceleram?|敵弾が速くなるのは？|子弹何时加速？|언제 탄이 빨라질까?|子彈何時加速？
+LESS TIME TO DODGE|Menos tiempo para esquivar|Moins de temps pour esquiver|Meno tempo per schivare|Weniger Zeit zum Ausweichen|Menos tempo para desviar|回避時間の短縮|闪避时间缩短|짧아진 회피 시간|閃避時間縮短
+A SHORTER WARNING|Menos tiempo de aviso|Alerte plus courte|Preavviso ridotto|Kürzere Vorwarnung|Aviso mais curto|予告時間の短縮|预警时间缩短|짧아진 경고|預警時間縮短
+RANK LIMITS|Límites del rank|Limites du rang|Limiti del rank|Ranggrenzen|Limites do rank|ランクの限界|难度范围|랭크 한계|難度范圍
+WHY DID THE METER STAY PUT?|¿Por qué no se mueve el medidor?|Pourquoi la jauge reste fixe ?|Perché il valore non cambia?|Warum bleibt die Anzeige gleich?|Por que o medidor não mudou?|表示が変わらない理由|为何难度计没有变化？|게이지가 그대로인 이유|為何難度計沒有變化？
+COMMON MYTHS|Falsos mitos|Idées reçues|Falsi miti|Mythen|Mitos comuns|よくある誤解|常见误解|흔한 오해|常見誤解
+PRACTICE|Práctica|Entraînement|Pratica|Übung|Prática|練習|练习|연습|練習
+CAN I WAIT IT OUT?|¿Baja si espero?|Suffit-il d'attendre ?|Basta aspettare?|Hilft Abwarten?|Adianta esperar?|待てば下がる？|等待有用吗？|기다리면 내려갈까?|等待有用嗎？
+MODE|Modo|Mode|Modo|Modus|Modo|モード|模式|모드|模式
+SPARES|Reservas|Réserves|Riserve|Reserven|Reservas|予備機|备用机|예비기|備用機
+SPARE|Reserva|Réserve|Riserva|Reserve|Reserva|予備機|备用机|예비기|備用機
+STARTING RANK|Rank inicial|Rang initial|Rank iniziale|Startrang|Rank inicial|開始ランク|初始难度|시작 랭크|初始難度
+NO GEAR   0|Sin equipo 0|Sans arme 0|Senza armi 0|Ohne Waffen 0|Sem armas 0|装備なし 0|无装备 0|장비 없음 0|無裝備 0
++1 EACH|+1 cada uno|+1 chacun|+1 ciascuno|Je +1|+1 cada|各+1|各+1|각 +1|各+1
++1 SHARED|+1 entre ambas|+1 commun|+1 condiviso|Zusammen +1|+1 em comum|共通+1|共用+1|공유 +1|共用+1
+BEFORE|Antes|Avant|Prima|Vorher|Antes|前|之前|이전|之前
+FRAMES|Cuadros|Images|Fotogrammi|Bilder|Quadros|フレーム|帧|프레임|幀
+SLOTS|Huecos|Places|Posti|Plätze|Espaços|枠|名额|칸|名額
+DISTANCE IN THE SAME TIME|Distancia en el mismo tiempo|Distance à durée égale|Distanza nello stesso tempo|Strecke in gleicher Zeit|Distância no mesmo tempo|同じ時間で進む距離|相同时间内的距离|같은 시간 동안의 거리|相同時間內的距離
+WAITING|Esperar|Attendre|Attesa|Warten|Esperar|待機|等待|대기|等待
+FIRING|Disparar|Tirer|Fuoco|Feuern|Atirar|発射|射击|발사|射擊
+KILLS|Bajas|Victimes|Uccisioni|Abschüsse|Abates|撃破|击杀|격파|擊殺
+OPENING A POD|Abrir cápsula|Ouvrir|Apri capsula|Kapsel öffnen|Abrir cápsula|カプセル開封|打开胶囊|캡슐 열기|打開膠囊
+FIRST LASER|Primer láser|Premier laser|Primo laser|Erster Laser|Primeiro laser|初レーザー|首次激光|첫 레이저|首次激光
+CHAPTERS|Capítulos|Chapitres|Capitoli|Kapitel|Capítulos|目次|目录|목차|目錄
+RANK CALCULATOR|Calculadora de rank|Calcul du rang|Calcolo rank|Rangrechner|Cálculo de rank|ランク計算機|难度计算器|랭크 계산기|難度計算器
+PRACTICE ONLY / YOUR GAME IS UNCHANGED|Solo práctica / Tu partida no cambia|Exercice / Partie inchangée|Solo pratica / Partita invariata|Nur Übung / Dein Spiel bleibt unverändert|Treino / Sua partida não muda|練習用 / ゲームには影響しません|仅供练习 / 不影响游戏|연습용 / 게임에 영향 없음|僅供練習 / 不影響游戲
+NEITHER|Ninguna|Aucune|Nessuna|Keine|Nenhuma|なし|都没有|없음|都沒有
+BOTH|Ambas|Les deux|Entrambe|Beide|Ambas|両方|两者|둘 다|兩者
+YOUR CHOICE|Elección|Choix|Scelta|Auswahl|Escolha|選択|选择|선택|選擇
+TOTAL|Total|Total|Totale|Summe|Total|合計|合计|합계|合計
+CAPPED AT 7|Tope de 7|Plafond 7|Massimo 7|Maximum 7|Máximo 7|上限7|上限7|최대 7|上限7
+HELD AT 0|Mínimo 0|Minimum 0|Minimo 0|Minimum 0|Mínimo 0|下限0|下限0|최소 0|下限0
+IN RANGE|En rango|Valide|Nei limiti|Im Bereich|Na faixa|範囲内|范围内|범위 안|范圍內
+SIDE / AIMED ATTACK|Lateral / Tiro dirigido|Profil / Tir ciblé|Lato / Tiro mirato|Seite / Gezielter Schuss|Lateral / Tiro mirado|横 / 自機狙い|横版 / 瞄准射击|횡스크롤 / 조준 공격|橫版 / 瞄準射擊
+TOP / SECTOR WAVES|Aérea / Oleadas por sector|Dessus / Vagues par secteur|Alto / Ondate di settore|Oben / Sektorwellen|Aérea / Ondas por setor|上空 / 区画の編隊|俯视 / 区域敌群|탑뷰 / 구역별 편대|俯視 / 區域敵群
+SHOT ATTEMPT|Intento de tiro|Essai de tir|Tentativo|Schussversuch|Tentativa de tiro|射撃判定|射击判定|발사 시도|射擊判定
+WAVE CHECK|Comprobar oleada|Test de vague|Controllo ondata|Wellenprüfung|Teste de onda|編隊判定|敌群判定|편대 확인|敵群判定
+EVERY|Cada|Tous les|Ogni|Alle|A cada|間隔|每隔|간격|每隔
+BULLET SPEED|Velocidad de bala|Vitesse des tirs|Velocità colpi|Schusstempo|Velocidade da bala|弾速|弹速|탄속|彈速
+BULLET SLOTS|Huecos de bala|Places de tir|Posti colpi|Schussplätze|Espaços de bala|弾数枠|子弹名额|적탄 칸|子彈名額
+CHOOSE AND ADJUST|Elegir y ajustar|Choisir et régler|Scegli e regola|Wählen und ändern|Escolher e ajustar|選択と調整|选择和调整|선택 및 조절|選擇和調整
+BACK TO GUIDE|Volver a la guía|Retour au guide|Torna alla guida|Zur Anleitung|Voltar ao guia|解説へ戻る|返回指南|가이드로|返回指南
+% OF RANK 0|% del rank 0|% du rang 0|% del rank 0|% von Rang 0|% do rank 0|%（ランク0比）|%（相对难度0）|% (랭크 0 대비)|%（相對難度0）

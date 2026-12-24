@@ -1,0 +1,6 @@
+ALL|Todas|Toutes|Tutte|Alle|Todas|すべて|全部|모두|全部
+POWER UP|Mejora|Bonus|Bonus|Extra|Item|強化|强化|강화|強化
+PLAYING|En curso|En cours|In corso|Läuft|Tocando|再生中|播放中|재생 중|播放中
+RESET|Reiniciar|Réinit.|Ripristina|Zurücksetzen|Restaurar|初期化|重置|초기화|重置
+PROFILE|Perfil|Profil|Profilo|Profil|Perfil|出力設定|输出模式|출력 설정|輸出模式
+SCORE|Puntos|Score|Punti|Punkte|Pontos|得点|得分|점수|得分

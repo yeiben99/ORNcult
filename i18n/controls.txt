@@ -1,0 +1,33 @@
+CONTROLS|CONTROLES|COMMANDES|CONTROLLI|STEUERUNG|CONTROLES|コントロール|操作说明|조작법|操作說明
+KEYBOARD|TECLADO|CLAVIER|TASTIERA|TASTATUR|TECLADO|キーボード|键盘|키보드|鍵盤
+CHANGE HUD|CAMBIAR HUD|CHANGER HUD|MODIFICA HUD|HUD WECHSELN|MUDAR HUD|HUD 変更|切换界面|HUD 변경|切換介面
+MAP ZOOM|ZOOM DEL MAPA|ZOOM CARTE|ZOOM MAPPA|KARTEN ZOOM|ZOOM DO MAPA|マップズーム|地图缩放|지도 확대|地圖縮放
+VOLUME|VOLUMEN|VOLUME|VOLUME|LAUTSTÄRKE|VOLUME|音量|音量|볼륨|音量
+SWITCH WEAPON|CAMBIAR ARMA|CHANGER ARMEMENT|CAMBIA ARMA|WAFFE WECHSELN|TROCAR ARMA|武器切り替え|切换武器|무기 전환|切換武器
+MAP|MAPA|CARTE|MAPPA|KARTE|MAPA|マップ|地图|맵|地圖
+HOLD UP TO 10 S|HASTA 10 S|TENIR JUSQU'À 10 S|TIENI FINO A 10 S|HALTEN BIS ZU 10 S|SEGURE ATÉ 10 S|長押しで最大10秒|按住最多 10 秒|최대 10초간 누르기|按住最多 10 秒
+HOLD FOR HALF SPEED|MANTÉN PARA IR AL 50 %|MAINTENEZ POUR VOLER À MI-VITESSE|TIENI PREMUTO PER DIMEZZARE LA VELOCITÀ|FÜR HALBES TEMPO HALTEN|SEGURE PARA VOAR À METADE DA VELOCIDADE|長押しで速度が半分に|按住后速度减半|누르고 있으면 속도가 절반으로 줄어듭니다|按住時速度減半
+LEFT STICK|STICK IZQUIERDO|STICK GAUCHE|STICK SINISTRO|LINKER STICK|ANALÓGICO ESQ.|左スティック|左摇杆|왼쪽 스틱|左搖桿
+STEER AND NAVIGATE|MOVERSE Y ELEGIR|PILOTAGE ET MENUS|PILOTA E SCEGLI|STEUERUNG UND MENÜS|PILOTAR E NAVEGAR|移動とメニュー操作|移动和选择菜单|이동 및 메뉴 조작|移動與選單操作
+OPEN PAUSE MENU|ABRIR EL MENÚ DE PAUSA|OUVRIR LE MENU DE PAUSE|APRI IL MENU DI PAUSA|PAUSEMENÜ ÖFFNEN|ABRIR MENU DE PAUSA|ポーズメニュー|打开暂停菜单|일시정지 메뉴 열기|開啟暫停選單
+IN, OUT OR OUT EX|DENTRO, FUERA O EX|INT., EXT. OU EX|INTERNO, ESTERNO O EX|INNEN, AUSSEN ODER EX|DENTRO, FORA OU EX|画面内・画面外・EX|画面内、画面外或 EX|화면 안, 밖 또는 EX|畫面內、畫面外或 EX
+BACK IN MENUS|VOLVER EN LOS MENÚS|RETOUR DANS LES MENUS|INDIETRO NEI MENU|IM MENÜ ZURÜCK|VOLTAR NOS MENUS|メニューで戻る|菜单中返回|메뉴에서 뒤로|選單中返回
+CONFIRM IN MENUS|CONFIRMAR EN MENÚS|VALIDER DANS LES MENUS|CONFERMA NEI MENU|IM MENÜ BESTÄTIGEN|CONFIRMAR NOS MENUS|メニューで決定|菜单中确认|메뉴에서 선택|選單中確認
+HOLD TO PREVIEW|MANTÉN PULSADO PARA PROBAR|MAINTENIR POUR VOIR|TIENI PREMUTO PER PROVARE|FÜR VORSCHAU HALTEN|SEGURE PARA VER|長押しでプレビュー|长按预览|길게 눌러 미리 보기|按住預覽
+OPTIONS BUTTON|BOTÓN OPTIONS|BOUTON OPTIONS|TASTO OPTIONS|OPTIONS-TASTE|BOTÃO OPTIONS|OPTIONSボタン|选项键|옵션 버튼|OPTIONS 按鈕
+MENU BUTTON|BOTÓN MENÚ|BOUTON MENU|TASTO MENU|MENÜTASTE|BOTÃO MENU|メニューボタン|菜单键|메뉴 버튼|MENU 按鈕
+WEAPON|ARMA|ARMEMENT|ARMA|WAFFE|ARMA|武器|武器|무기|武器
+SKIP|SALTAR|SAUTER|SALTA|ÜBERSPRINGEN|PULAR|スキップ|跳过|건너뛰기|跳過
+HOLD|MANTÉN|MAINTENEZ|TIENI PREMUTO|HALTEN|SEGURE|長押し|长按|길게 누르기|按住
+HITBOXES|Hitboxes|Collisions|Collisioni|Trefferzonen|Colisões|当たり判定|碰撞框|판정 표시|碰撞框
+QUIT / BACK|Salir / Atrás|Quitter / Retour|Esci / Indietro|Ende / Zurück|Sair / Voltar|終了・戻る|退出 / 返回|종료 / 뒤로|退出 / 返回
+NEXT BASE|Siguiente base|Base suivante|Base seguente|Nächste Basis|Próxima base|次の基地|下一基地|다음 기지|下一基地
+DEVICE|Dispositivo|Périphérique|Dispositivo|Eingabegerät|Dispositivo|入力機器|输入设备|입력 장치|輸入裝置
+EXIT SIMULATION|Salir del simulador|Quitter la simulation|Esci dalla simulazione|Simulation beenden|Sair da simulação|シミュレーション終了|退出模拟|시뮬레이션 종료|退出模擬
+FIGHT SERPENT|Luchar con Serpent|Affronter Serpent|Sfida Serpent|Gegen Serpent|Enfrentar Serpent|サーペントと戦う|挑战巨蛇|서펀트와 대결|挑戰巨蛇
+LOCK BASE|Fijar base|Cibler la base|Punta la base|Basis auswählen|Fixar base|基地を指定|锁定基地|기지 고정|鎖定基地
+SHOT SETTING|Según configuración|Selon les réglages|Come da impostazioni|Wie eingestellt|Conforme os ajustes|連射設定に従う|按射击设置|사격 설정 적용|依射擊設定
+SHIFT|Mayús|Maj|Maiusc|Umschalt|Shift|Shift|Shift|Shift|Shift
+SPACE|Espacio|Espace|Spazio|Leertaste|Espaço|スペース|空格|스페이스|空格
+SWITCH PRO  /  LABELS|Switch Pro / Letras|Switch Pro / Lettres|Switch Pro / Lettere|Switch Pro / Tasten|Switch Pro / Letras|Switch Pro / 文字|Switch Pro / 字母|Switch Pro / 문자|Switch Pro / 字母
+SWITCH PRO  /  POSITION|Switch Pro / Posición|Switch Pro / Position|Switch Pro / Posizione|Switch Pro / Position|Switch Pro / Posição|Switch Pro / 位置|Switch Pro / 位置|Switch Pro / 위치|Switch Pro / 位置

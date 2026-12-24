@@ -1,0 +1,26 @@
+A massive energy blast wiped out Leda, the best defended planet in the Federation, in an instant.|Una descarga de energía arrasó en un instante Leda, el planeta mejor protegido de la Federación.|Une décharge d'énergie a anéanti en un instant Léda, la planète la mieux défendue de la Fédération.|Un lampo di energia ha annientato Leda, il pianeta più difeso della Federazione.|Ein gewaltiger Energiestoß zerstörte Leda, den bestgeschützten Planeten der Föderation, in einem Augenblick.|Uma descarga de energia destruiu num instante Leda, o planeta mais protegido da Federação.|連邦最強の防衛力を誇る惑星レダが一瞬で消滅した。|巨大的能量冲击瞬间摧毁了联邦防御最严密的行星莱达。|연방 최강의 방어력을 자랑하던 레다 행성이 거대한 에너지 공격에 순식간에 사라졌다.|巨大的能量沖擊瞬間摧毀了聯邦防御最嚴密的行星萊達。
+The attack came from Pleareos, the fearsome battle fortress built by the ORN Empire.|El ataque procedía de Pleareos, la temible fortaleza de combate del Imperio ORN.|L'attaque venait de Pleareos, la redoutable forteresse de combat de l'Empire ORN.|L'attacco proveniva da Pleareos, la terribile fortezza da guerra dell'Impero ORN.|Der Angriff kam von Pleareos, der gefürchteten Kampffestung des ORN-Imperiums.|O ataque veio de Pleareos, a temível fortaleza de combate do Império ORN.|オーンの戦闘要塞プレアレオースの力だ。|这正是奥恩帝国的恐怖武器，战斗要塞普雷亚雷奥斯的威力。|오른 제국의 무시무시한 전투 요새 플레아레오스가 가한 일격이었다.|這正是奧恩帝國的恐怖武器，戰斗要塞普雷亞雷奧斯的威力。
+Federation Command ordered every combat unit near ORN to destroy Pleareos.|El mando de la Federación ordenó a todas las unidades cercanas a ORN que destruyeran Pleareos.|Le commandement fédéral ordonna à toutes les unités proches d'ORN de détruire Pleareos.|Il comando federale ordinò a tutte le unità vicine a ORN di distruggere Pleareos.|Das Oberkommando befahl allen Einheiten nahe ORN, Pleareos zu zerstören.|O comando da Federação ordenou a todas as unidades perto de ORN que destruíssem Pleareos.|連邦軍は各部隊に破壊を命じた。|联邦司令部命令奥恩附近的所有作战部队摧毁普雷亚雷奥斯。|연방 사령부는 오른 인근의 모든 전투 부대에 플레아레오스 파괴를 명령했다.|聯邦司令部命令奧恩附近的所有作戰部隊摧毀普雷亞雷奧斯。
+Launch, Exceliza! Put an end to ORN's plans!|¡Despega, Exceliza! ¡Frustra los planes de ORN!|Décolle, Exceliza ! Déjoue les plans d'ORN !|Decolla, Exceliza! Ferma i piani di ORN!|Starte, Exceliza! Durchkreuze ORNs Pläne!|Voe, Exceliza! Acabe com os planos de ORN!|飛び立てエクセリーザよ！|起飞吧，埃克塞利萨！粉碎奥恩的野心！|출격하라, 엑셀리자! 오른의 야망을 꺾어라!|起飛吧，埃克塞利薩！粉碎奧恩的野心！
+With one desperate shot, Exceliza pierced the core of Pleareos!|¡En un último intento, Exceliza atravesó de un disparo el núcleo de Pleareos!|D'un tir désespéré, Exceliza a percé le cœur de Pleareos !|Con un colpo disperato, Exceliza ha trafitto il nucleo di Pleareos!|Mit einem letzten Schuss durchschlug Exceliza den Kern von Pleareos!|Com um disparo desesperado, Exceliza perfurou o núcleo de Pleareos!|エクセリーザの一撃が中心核を貫いた！|埃克塞利萨拼死一击，贯穿了普雷亚雷奥斯的核心！|엑셀리자의 필사적인 일격이 플레아레오스의 핵을 꿰뚫었다!|埃克塞利薩拼死一擊，貫穿了普雷亞雷奧斯的核心！
+Pleareos vanished into the darkness of space...|Pleareos se perdió en la oscuridad del espacio...|Pleareos a sombré dans les ténèbres de l'espace...|Pleareos svanì nel buio dello spazio...|Pleareos versank in der Dunkelheit des Alls...|Pleareos sumiu na escuridão do espaço...|暗黒の宇宙に飲み込まれるプレアレオース…|普雷亚雷奥斯消失在漆黑的宇宙中……|플레아레오스는 우주의 어둠 속으로 사라졌다...|普雷亞雷奧斯消失在漆黑的宇宙中……
+"Mission complete. Returning to base!"|«¡Misión cumplida! Volvemos a la base».|« Mission accomplie ! On rentre ! »|"Missione compiuta! Rientriamo!"|"Auftrag erfüllt! Wir kehren zurück!"|"Missão cumprida! Voltando à base!"|「作戦終了、帰還する！」|“任务完成，返航！”|"작전 완료, 귀환한다!"|“任務完成，返航！”
+STAFF|Equipo|Équipe|Squadra|Team|Equipe|スタッフ|制作人员|제작진|制作人員
+PROGRAM|Programación|Programmation|Programmazione|Programmierung|Programação|プログラム|程序|프로그래밍|程序
+GRAPHICS AND DESIGN|Gráficos y diseño|Graphismes et design|Grafica e design|Grafik und Design|Gráficos e design|グラフィックとデザイン|美术与设计|그래픽 및 디자인|美術與設計
+STAGE DESIGN|Diseño de fases|Conception des niveaux|Design dei livelli|Leveldesign|Design das fases|ステージ設計|关卡设计|스테이지 디자인|關卡設計
+SCRIPT|Textos|Textes|Testi|Texte|Textos|テキスト|文案|글|文案
+GOTO NEXT STAGE|Siguiente fase|Niveau suivant|Livello successivo|Weiter zum nächsten Level|Próxima fase|次のステージへ|进入下一关|다음 스테이지|進入下一關
+PUSH FIRE TRIGGER|Pulsa disparo|Appuyez sur tir|Premi fuoco|Feuer drücken|Aperte o tiro|ショットを押す|按射击键|발사 버튼 누르기|按射擊鍵
+VOICE|Voces|Voix|Voci|Stimmen|Vozes|音声|语音|음성|語音
+STOCK|Vidas|Vies|Vite|Leben|Vidas|残機|余命|목숨|余命
+VERY HARD|Muy difícil|Très difficile|Molto difficile|Sehr schwer|Muito difícil|最高難度|极难|매우 어려움|極難
+NORMAL SHOT|Manual|Tir manuel|Manuale|Manuell|Manual|通常射撃|手动射击|일반 사격|手動射擊
+FULL AUTO|Automático|Tir auto|Automatico|Dauerfeuer|Automático|連射|自动连射|자동 연사|自動連射
+PLANET OF NEPURA|Planeta Nepura|Planète Nepura|Pianeta Nepura|Planet Nepura|Planeta Nepura|惑星ネピュラ|尼普拉行星|네퓨라 행성|尼普拉行星
+UNDERGROUND CITY|Ciudad subterránea|Ville souterraine|Città sotterranea|Unterirdische Stadt|Cidade subterrânea|地下都市|地下都市|지하 도시|地下都市
+DUMP ZONE|Vertedero|Décharge|Discarica|Schrottplatz|Depósito de lixo|廃棄場|废弃区|폐기장|廢棄區
+UNDEVELOPED REGION|Región inexplorada|Région inexplorée|Terra inesplorata|Unerschlossenes Land|Região inexplorada|未開地|未开发地区|미개척지|未開發地區
+ANCIENT RUINS|Ruinas antiguas|Ruines antiques|Antiche rovine|Alte Ruinen|Ruínas antigas|古代遺跡|古代遗迹|고대 유적|古代遺跡
+REMAINING|Quedan|Reste|Restano|Übrig|Faltam|残り|剩余|남음|剩余
+LOCATION|Posición|Position|Posizione|Position|Posição|現在地|位置|위치|位置

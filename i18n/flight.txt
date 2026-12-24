@@ -1,0 +1,7 @@
+ASPECT RATIO|Relación de aspecto|Format d'image|Formato video|Bildformat|Proporção da tela|画面比率|画面比例|화면 비율|畫面比例
+CLASSIC CRT|CRT clásico|CRT classique|CRT classico|Klassischer CRT|CRT clássico|標準ブラウン管|经典显像管|클래식 CRT|經典映像管
+SQUARE PIXELS|Píxeles cuadrados|Pixels carrés|Pixel quadrati|Quadratische Pixel|Pixels quadrados|正方形ピクセル|方形像素|정사각형 픽셀|方形像素
+ADJUST THE PLAYFIELD SHAPE|Ajusta el formato de la pantalla de juego|Régler le format de la zone de jeu|Regola il formato dell'area di gioco|Spielfeldformat anpassen|Ajuste o formato da área de jogo|ゲーム画面の比率を変更|调整游戏画面比例|게임 화면 비율 조절|調整遊戲畫面比例
+FOCUS MOVE|Vuelo de precisión|Vol de précision|Volo di precisione|Präzisionsflug|Voo de precisão|低速移動|低速移动|저속 이동|低速移動
+HOLD LB OR SHIFT FOR HALF SHIP SPEED|Mantén LB o Mayús para volar al 50%|Maintenir LB ou Maj pour voler à 50%|Tieni LB o Maiusc per volare al 50%|LB oder Umschalt halten für halbes Tempo|Segure LB ou Shift para voar a 50%|LBかShiftを押している間は自機速度が半分に|按住 LB 或 Shift 使战机速度减半|LB 또는 Shift를 누르는 동안 기체 속도 절반|按住 LB 或 Shift 使戰機速度減半
+LB / SHIFT|LB / Mayús|LB / Maj|LB / Maiusc|LB / Umschalt|LB / Shift|LB / Shift|LB / Shift|LB / Shift|LB / Shift
